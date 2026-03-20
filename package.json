@@ -1,0 +1,26 @@
+{
+  "name": "tp3-dai",
+  "version": "1.0.0",
+  "description": "",
+  "homepage": "https://github.com/Joakiri/TP-3-DAI#readme",
+  "bugs": {
+    "url": "https://github.com/Joakiri/TP-3-DAI/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Joakiri/TP-3-DAI.git"
+  },
+  "license": "ISC",
+  "author": "",
+  "type": "module",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "country-to-currency": "^2.0.3",
+    "cowsay": "^1.6.0",
+    "dayjs": "^1.11.20"
+  }
+}
